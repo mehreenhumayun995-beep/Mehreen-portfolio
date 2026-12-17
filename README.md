@@ -23,3 +23,6 @@ Search index.html for "mailto:" (email) and "linkedin.com" (LinkedIn). When the 
 
 ## Certificates
 The two "View certificate" buttons (NIGAB and LRRI) open the images in assets/certificates/. Keep that folder next to index.html when uploading. To hide a certificate, delete its button in index.html.
+
+## Contact form
+The form sends messages to your Gmail through the free FormSubmit service. After uploading the site, open it online, send one test message, then open the activation email FormSubmit sends to your Gmail (also check Spam) and confirm it once. After that, messages arrive normally. The form cannot send from the preview or a local file.
